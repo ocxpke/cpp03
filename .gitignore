@@ -1,0 +1,7 @@
+*.o
+clapTrap
+scavTrap
+fragTrap
+diamondTrap
+*.sh
+*.txt
